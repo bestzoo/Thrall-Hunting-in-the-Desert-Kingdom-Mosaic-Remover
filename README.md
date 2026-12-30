@@ -33,13 +33,6 @@ public void SetMozaicVisible(bool visible) => _mozaic.SetActive(visible);
 | `检查状态.bat` | 查看当前状态：原始版 / 已打补丁 / 未知 |
 | `patch_mozaic.py` | 实际执行脚本（`check` / `apply` / `restore`，可加 `--game <游戏目录>`） |
 
-命令行示例：
-
-```bat
-py -3 patch_mozaic.py check   --game "D:\Games\The_Desert_Kingdom_Final_3.1.1_win"
-py -3 patch_mozaic.py apply   --game "D:\Games\The_Desert_Kingdom_Final_3.1.1_win"
-py -3 patch_mozaic.py restore --game "D:\Games\The_Desert_Kingdom_Final_3.1.1_win"
-```
 
 更新游戏后若 DLL 结构变化，脚本会拒绝写入并提示「IL 形状与预期不符」，不会损坏文件。
 
